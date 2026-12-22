@@ -1,0 +1,20 @@
+[project]
+name = "chaosvoid"
+version = "0.1a0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "MarlicVonBarien", email = "johnsnat2026@proton.me" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.4.6",
+    "tcod>=21.2.5",
+]
+
+[project.scripts]
+chaosvoid = "chaosvoid:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
