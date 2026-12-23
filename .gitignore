@@ -228,6 +228,7 @@ __pycache__/
 build/
 dist/
 wheels/
+src/
 *.egg-info
 
 # Virtual environments
