@@ -1,7 +1,7 @@
 [project]
 name = "chaosvoid"
-version = "0.1a0"
-description = "Add your description here"
+version = "0.4a0"
+description = "Following along with the roguelike tutorial found at: https://www.rogueliketutorials.com"
 readme = "README.md"
 authors = [
     { name = "MarlicVonBarien", email = "johnsnat2026@proton.me" }
