@@ -58,6 +58,7 @@ def main():
             try:
                 for event in tcod.event.wait():
                     context.convert_event(event)
+                    event = context.convert_event(event)
                     engine.event_handler.handle_events(event)
             except Exception: 
                 traceback.print_exc()

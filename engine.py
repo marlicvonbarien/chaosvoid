@@ -28,7 +28,7 @@ class Engine:
             if entity.ai:
                 try:
                     entity.ai.perform()
-                except exceptsion.Impossible:
+                except exceptions.Impossible:
                     pass # Ignore impossible actions from AI.
 
     def update_fov(self) -> None:
