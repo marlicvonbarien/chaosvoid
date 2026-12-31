@@ -1,6 +1,6 @@
 [project]
 name = "chaosvoid"
-version = "0.4a0"
+version = "0.9"
 description = "Following along with the roguelike tutorial found at: https://www.rogueliketutorials.com"
 readme = "README.md"
 authors = [
@@ -8,6 +8,7 @@ authors = [
 ]
 requires-python = ">=3.11"
 dependencies = [
+    "mkdocstrings-python>=2.0.12",
     "numpy>=2.4.6",
     "tcod>=21.2.5",
 ]
